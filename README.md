@@ -9,7 +9,7 @@
 
 ### 🚀 What I Work With
 
-- 🐍 **Python (Pandas, NumPy, SciPy)**
+- 🐍 **Python (Pandas, NumPy,Pandas, SciPy)**
 - 🗄️ **SQL (Joins, CTEs, Window Functions)**
 - 📊 **Power BI (DAX)**
 - 📈 **EDA, Feature Engineering, Funnel Analysis**
